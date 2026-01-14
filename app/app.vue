@@ -27,7 +27,7 @@ useSeoMeta({
 
 <template>
   <UApp>
-    <UHeader>
+    <UHeader :toggle="false">
       <template #left>
         <NuxtLink to="/">
           <div class="flex items-center space-x-2">
@@ -35,8 +35,6 @@ useSeoMeta({
             <h1 class="text-2xl font-bold">HEIC <span class="text-primary">to PNG</span></h1>
           </div>
         </NuxtLink>
-
-        <TemplateMenu />
       </template>
 
       <template #right>
