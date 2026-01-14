@@ -2,6 +2,8 @@
 
 [![Nuxt UI](https://img.shields.io/badge/Made%20with-Nuxt%20UI-00DC82?logo=nuxt&labelColor=020420)](https://ui.nuxt.com)
 
+[**Live Demo**](https://fabiencont.github.io/HEIC_to_png_website/)
+
 **Secure, offline HEIC/HEIF to PNG converter running entirely in your browser.**
 
 This tool allows you to convert Apple's High Efficiency Image File Format images to PNG without uploading your data to any server. Your photos never leave your device.
